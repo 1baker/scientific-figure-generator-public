@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "authored-figure-scene.v1",
+  "caption": "Illustrative conventions for confirmed and proposed links. No real observation or result is represented.",
+  "targetSlot": { "widthPt": 504, "heightPt": 204 },
+  "bodyObjectIds": [],
+  "scene": {
+    "document": { "title": "Illustrative relationship styles", "width": 504, "height": 204 },
+    "elements": [
+      { "type": "rect", "id": "paper", "x": 0, "y": 0, "width": 504, "height": 204, "style": { "fill": "#FFFFFF", "stroke": null } },
+      { "type": "text", "id": "title", "x": 30, "y": 16, "text": "Illustrative relationship styles", "size": 18, "font": "DejaVu Sans", "style": { "fill": "#17324A" } },
+      { "type": "rect", "id": "input-a-body", "x": 30, "y": 68, "width": 96, "height": 36, "style": { "fill": "#FFFFFF", "stroke": "#475569", "strokeWidth": 1 } },
+      { "type": "rect", "id": "output-a-body", "x": 378, "y": 68, "width": 96, "height": 36, "style": { "fill": "#FFFFFF", "stroke": "#475569", "strokeWidth": 1 } },
+      { "type": "rect", "id": "input-b-body", "x": 30, "y": 140, "width": 96, "height": 36, "style": { "fill": "#FFFFFF", "stroke": "#475569", "strokeWidth": 1 } },
+      { "type": "rect", "id": "output-b-body", "x": 378, "y": 140, "width": 96, "height": 36, "style": { "fill": "#FFFFFF", "stroke": "#475569", "strokeWidth": 1 } },
+      { "type": "line", "id": "confirmed-shaft", "x": 126, "y": 86, "x2": 378, "y2": 86, "style": { "stroke": "#475569", "strokeWidth": 1 } },
+      { "type": "polygon", "id": "confirmed-head", "x": 0, "y": 0, "points": [{ "x": 378, "y": 86 }, { "x": 372, "y": 83 }, { "x": 372, "y": 89 }], "style": { "fill": "#475569", "stroke": null } },
+      { "type": "line", "id": "proposed-shaft", "x": 126, "y": 158, "x2": 378, "y2": 158, "style": { "stroke": "#475569", "strokeWidth": 1, "dashArray": [7, 4] } },
+      { "type": "polygon", "id": "proposed-head", "x": 0, "y": 0, "points": [{ "x": 378, "y": 158 }, { "x": 372, "y": 155 }, { "x": 372, "y": 161 }], "style": { "fill": "#475569", "stroke": null } },
+      { "type": "text", "id": "input-a-label", "x": 44, "y": 79, "text": "Input A", "size": 12, "font": "DejaVu Sans", "style": { "fill": "#17324A" } },
+      { "type": "text", "id": "output-a-label", "x": 392, "y": 79, "text": "Output A", "size": 12, "font": "DejaVu Sans", "style": { "fill": "#17324A" } },
+      { "type": "text", "id": "input-b-label", "x": 44, "y": 151, "text": "Input B", "size": 12, "font": "DejaVu Sans", "style": { "fill": "#17324A" } },
+      { "type": "text", "id": "output-b-label", "x": 392, "y": 151, "text": "Output B", "size": 12, "font": "DejaVu Sans", "style": { "fill": "#17324A" } },
+      { "type": "text", "id": "confirmed-label", "x": 192, "y": 64, "text": "Confirmed link", "size": 12, "font": "DejaVu Sans", "style": { "fill": "#17324A" } },
+      { "type": "text", "id": "proposed-label", "x": 192, "y": 136, "text": "Proposed link", "size": 12, "font": "DejaVu Sans", "style": { "fill": "#17324A" } }
+    ],
+    "semantics": {
+      "objects": [
+        { "id": "input-a", "kind": "input", "elementIds": ["input-a-body", "input-a-label"] },
+        { "id": "output-a", "kind": "output", "elementIds": ["output-a-body", "output-a-label"] },
+        { "id": "input-b", "kind": "input", "elementIds": ["input-b-body", "input-b-label"] },
+        { "id": "output-b", "kind": "output", "elementIds": ["output-b-body", "output-b-label"] }
+      ],
+      "relationships": [
+        { "id": "confirmed", "sourceObjectId": "input-a", "predicate": "confirmed-link", "targetObjectId": "output-a", "visualElementIds": ["confirmed-shaft", "confirmed-head", "confirmed-label"] },
+        { "id": "proposed", "sourceObjectId": "input-b", "predicate": "proposed-link", "targetObjectId": "output-b", "visualElementIds": ["proposed-shaft", "proposed-head", "proposed-label"] }
+      ]
+    }
+  }
+}
